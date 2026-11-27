@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "title": "abayaMatch | Find the abaya you love, from a single photo",
+    "description": "abayaMatch finds abayas similar to a photo you love, from registered Saudi abaya stores, with prices in Saudi riyals."
+  },
+  "currency": { "name": "Saudi riyal" },
+  "lang": { "label": "Language" },
+  "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+
+  "nav": {
+    "label": "Main", "home": "Home", "explore": "Explore", "mystyle": "My style", "forstores": "For stores",
+    "account": "Account settings", "signin": "Sign in",
+    "cartAria": { "one": "Cart, {n} item", "other": "Cart, {n} items" }
+  },
+  "footer": { "copy": "© abayaMatch · Graduation project demo", "about": "About", "forStores": "For stores", "storeLogin": "Store login", "reset": "Reset demo" },
+  "alt": { "product": "{name}, abaya", "hero": "Abayas from abayaMatch stores", "yourPhoto": "Your photo" },
+  "common": {
+    "all": "All", "viewAll": "View all", "registerStore": "Register your store", "clearFilters": "Clear filters", "exploreAbayas": "Explore abayas",
+    "searchPhoto": "Search by photo", "saveChanges": "Save changes", "comma": ", ", "viewPlans": "View plans", "login": "Log in", "logout": "Log out",
+    "support": "Contact support", "view": "View", "edit": "Edit", "show": "Show", "hide": "Hide"
+  },
+
+  "card": { "save": "Save to favorites", "unsave": "Remove from favorites", "soldBy": "Sold by {store}" },
+  "filters": {
+    "title": "Filters", "close": "Close filters", "category": "Category", "color": "Color", "size": "Size", "price": "Price ({cur})",
+    "minLabel": "Minimum price", "maxLabel": "Maximum price", "min": "Min", "max": "Max", "store": "Store", "clear": "Clear all", "show": "Show results"
+  },
+  "toolbar": {
+    "count": { "one": "{n} abaya", "other": "{n} abayas" },
+    "sortBy": "Sort by", "best": "Best match", "featured": "Featured", "low": "Price: low to high", "high": "Price: high to low"
+  },
+  "upload": {
+    "title": "Upload an abaya photo", "hint": "Drag a photo here, or choose one from your device. JPG or PNG.", "choose": "Choose photo",
+    "camera": "Take a photo", "find": "Find Similar Abayas", "privacy": "Your photo is used only to search for similar abayas."
+  },
+  "steps": {
+    "title": "How it works",
+    "t1": "Upload a photo", "d1": "Use a screenshot, a picture you took, or one you saved.",
+    "t2": "See similar abayas", "d2": "We match the cut, color and details with abayas from our stores.",
+    "t3": "Buy on abayaMatch", "d3": "Choose your size, add the abaya to your cart, and complete your purchase securely on abayaMatch."
+  },
+  "home": {
+    "title": "Find the abaya you love, from a single photo",
+    "sub": "Upload a photo of any abaya and abayaMatch shows you similar designs from registered stores, with prices in Saudi riyals.",
+    "byCat": "Shop by category", "byColor": "Shop by color", "featured": "Featured abayas",
+    "ctaTitle": "Own an abaya store?", "ctaSub": "Register your store so customers searching by photo can discover your abayas."
+  },
+  "explore": {
+    "title": "Explore abayas", "sub": "Browse abayas from every store on abayaMatch.", "searchLabel": "Search abayas",
+    "searchPh": "Search by name, store or category", "noneTitle": "No abayas match these filters", "noneSub": "Try removing a filter or two."
+  },
+  "search": {
+    "title": "Find similar abayas", "sub": "Upload a photo of an abaya you love. We’ll show you similar designs from our stores.",
+    "tip1": "Clear photo", "tipd1": "Use a photo where the abaya is easy to see.",
+    "tip2": "Whole abaya", "tipd2": "Show the full length if you can.",
+    "tip3": "Good light", "tipd3": "Daylight shows the true color best.",
+    "finding": "Finding similar abayas…", "looking": "Looking at color, cut and details"
+  },
+  "why": { "similar": "Very similar look", "sameColor": "Same color: {c}", "similarTone": "Similar tone: {c}", "detailed": "Detailed design", "simple": "Simple cut" },
+  "results": {
+    "title": "Similar abayas", "found": "We found:", "with": "with {c}", "detailed": "detailed design", "simple": "simple design",
+    "count": { "one": "{n} result", "other": "{n} results" }, "match": "{n}% match",
+    "change": "Change photo", "new": "New search", "noneTitle": "No similar abayas found", "noneSub": "Try removing filters or searching with a different photo."
+  },
+  "product": {
+    "naTitle": "This abaya is not available", "naSub": "It may have been removed by the store.", "brand": "Brand: {b}", "soldBy": "Sold by",
+    "color": "Color:", "size": "Size", "sizesNote": "Sizes crossed out are not available for this abaya.", "chooseSize": "Choose a size first.",
+    "description": "Description", "visitStore": "Visit Store", "addCart": "Add to Cart", "addCartNote": "Save to your abayaMatch cart to compare and decide later.",
+    "buyNow": "Buy Now", "buyNowNote": "Go straight to checkout and pay securely on abayaMatch.",
+    "deliveryNote": "Delivery fees are set by each store and shown at checkout.", "similar": "Similar abayas"
+  },
+  "status": {
+    "Active": "Active", "Pending": "Pending", "Hidden": "Hidden", "Suspended": "Suspended", "Rejected": "Rejected", "Paid": "Paid", "Failed": "Failed",
+    "Expiring soon": "Expiring soon", "In stock": "In stock", "Low stock": "Low stock", "Out of stock": "Out of stock"
+  },
+  "store": {
+    "notFound": "Store not found", "website": "Visit store website", "purchasesNote": "Purchases and payments are completed on abayaMatch",
+    "abayasFrom": "Abayas from {store}", "search": "Search this store", "noneSub": "Try removing a filter."
+  },
+  "cart": {
+    "title": "Your cart", "summaryLine": "{items} from {stores}",
+    "items": { "one": "{n} item", "other": "{n} items" },
+    "stores": { "one": "{n} store", "other": "{n} stores" },
+    "storesFrom": { "one": "{n} store", "other": "{n} stores" },
+    "subtotal": "Subtotal ({items})", "shipping": "Shipping ({stores})",
+    "emptyTitle": "Your cart is empty", "emptySub": "Find an abaya you love and add it to your cart.",
+    "visitStore": "Visit store", "color": "Color:", "size": "Size:", "each": "{price} each", "qtyFor": "Quantity for {name}",
+    "dec": "Decrease quantity", "inc": "Increase quantity", "remove": "Remove", "shipFrom": "Shipping from {store}",
+    "orderSummary": "Order summary", "total": "Total", "totalPaid": "Total paid", "checkout": "Proceed to Checkout", "continue": "Continue Shopping",
+    "payNote": "You’ll pay for all items securely on abayaMatch.", "line": "{color} · Size {size} · Qty {qty}"
+  },
+  "form": {
+    "fullName": "Full name", "namePh": "Your name", "email": "Email", "city": "City", "password": "Password", "passwordPh": "Your password",
+    "min8": "At least 8 characters", "newPassword": "New password", "confirmPassword": "Confirm password", "again": "Enter it again"
+  },
+  "checkout": {
+    "title": "Checkout", "sub": "Complete your order securely on abayaMatch.", "contact": "Contact details", "mobile": "Mobile number",
+    "address": "Delivery address", "district": "District", "street": "Street and building number", "streetPh": "Street, building",
+    "postal": "Postal code", "notes": "Delivery notes (optional)", "notesPh": "Landmark or instructions", "payment": "Payment", "method": "Payment method",
+    "payd_mada": "Pay with your mada debit card", "payd_visa": "Pay with a credit or debit card", "payd_apple": "Pay with Apple Pay on a supported device", "payd_stc": "Pay with your STC Pay wallet",
+    "cardName": "Name on card", "cardNum": "Card number", "expiry": "Expiry date", "expiryPh": "MM / YY", "cvc": "Security code (CVC)",
+    "demoNote": "Demo only: no real payment is taken. In the live site, payments would be processed securely by Moyasar.",
+    "payBtn": "Pay {price}", "back": "Back to cart", "processing": "Processing payment…",
+    "paidMada": "mada ending in {n}", "paidCard": "card ending in {n}", "pay_apple": "Apple Pay", "pay_stc": "STC Pay"
+  },
+  "confirmed": {
+    "title": "Order confirmed", "thanks": "Thank you, {name}. Your order has been placed. A confirmation would be sent to {email}.",
+    "number": "Order number", "eta": "Estimated delivery", "separate": "Each store ships its items separately.", "paidWith": "Paid with {pay}", "view": "View order"
+  },
+  "auth": {
+    "signinTitle": "Welcome back", "signinSub": "Sign in to your abayaMatch account.", "forgotLink": "Forgot password?", "signin": "Sign in",
+    "newHere": "New to abayaMatch?", "createLink": "Create an account", "demo": "Demo account:",
+    "signupTitle": "Create your account", "signupSub": "Save favorites, keep your photo searches and check out faster.", "create": "Create account",
+    "haveAccount": "Already have an account?"
+  },
+  "forgot": {
+    "t1": "Forgot your password?", "s1": "Enter your email and we’ll send you a reset link.", "send": "Send reset link", "back": "Back to sign in",
+    "t2": "Check your email", "s2": "We sent a reset link to your email.", "noMail": "Didn’t get it?", "resend": "Resend link", "demoLink": "Open demo link",
+    "t3": "Set a new password", "save": "Save new password", "t4": "Password updated", "s4": "You can now sign in with your new password."
+  },
+  "account": {
+    "title": "Account settings", "profile": "Profile", "current": "Current password", "currentPh": "Enter current password",
+    "confirmNew": "Confirm new password", "update": "Update password", "signout": "Sign out"
+  },
+  "mystyle": {
+    "title": "My style", "sub": "Your saved abayas and recent photo searches.", "saved": "Saved ({n})", "recent": "Recent searches",
+    "noSaved": "No saved abayas yet", "noSavedSub": "Tap the heart on any abaya to save it here.", "photoSearch": "Photo search",
+    "viewResults": "View results", "noRecent": "No photo searches yet"
+  },
+  "forstores": {
+    "eyebrow": "For abaya stores", "title": "Reach customers looking for abayas like yours",
+    "sub": "Join abayaMatch and let our AI photo search bring your abayas to the right customers.", "already": "Already registered?",
+    "st1": "Register your store", "sd1": "Fill in your store details. Our team reviews every store before it goes live.",
+    "st2": "Add your abayas", "sd2": "Upload photos and add colors, sizes 48–60, prices in Saudi riyals and availability from your dashboard.",
+    "st3": "Get matched with customers", "sd3": "When a customer uploads a photo, our AI shows your similar abayas in their results.",
+    "whyTitle": "Why stores join abayaMatch",
+    "wt1": "Found by photo search", "wd1": "Customers looking for a style like yours see your abayas, even if they don’t know your store.",
+    "wt2": "Simple store dashboard", "wd2": "Manage your abayas, photos, sizes, prices and stock in one place, in Arabic or English.",
+    "wt3": "Sales and checkout on abayaMatch", "wd3": "Customers add your abayas to their cart and pay securely on abayaMatch. You receive the order details to prepare and ship.",
+    "wt4": "Reviewed, trusted stores", "wd4": "Every store is approved before it appears, so customers shop with confidence.",
+    "plansTitle": "Monthly or yearly plans", "plansSub": "Monthly from {m} · Yearly from {y}"
+  },
+  "plans": {
+    "title": "Subscription plans", "sub": "Choose the plan that suits your store. Prices in Saudi riyals.", "yourPrice": "[YOUR PRICE]", "best": "Best value",
+    "perMonthly": "per month", "perYearly": "per year", "chooseMonthly": "Choose monthly", "chooseYearly": "Choose yearly",
+    "f1": "Your store page on abayaMatch", "f2": "Appear in AI photo search results", "f3": "Unlimited abaya listings", "f4": "Store dashboard in Arabic and English", "f5": "Orders and checkout on abayaMatch"
+  },
+  "plan": { "Monthly": "Monthly", "Yearly": "Yearly" },
+  "about": {
+    "eyebrow": "About abayaMatch",
+    "sub": "abayaMatch helps you find abayas similar to a photo you love, from registered abaya stores. It also helps those stores reach customers who are looking for their style.",
+    "whoTitle": "Who abayaMatch is for", "custTitle": "For customers",
+    "custSub": "Search by photo, browse abayas by category and color, save your favorites, and check out on abayaMatch.",
+    "storeTitle": "For stores", "storeSub": "Register your store, add your abayas, and appear in the results when customers search for similar styles.",
+    "storeBtn": "Learn more for stores"
+  },
+  "sreg": {
+    "title": "Register your store on abayaMatch", "sub": "Create your store account so customers who search by photo can discover your abayas.",
+    "st1": "Create your store account", "sd1": "Tell us about your store and set your login.",
+    "st2": "Choose a subscription", "sd2": "Monthly or yearly, paid in Saudi riyals.",
+    "st3": "Add your abayas", "sd3": "Upload photos, colors, prices and available sizes.",
+    "step": "Step 1 of 3 · Store details", "storeName": "Store name", "storeNamePh": "Your store name", "owner": "Owner full name",
+    "phone": "Phone number", "site": "Store website (optional)", "logo": "Store logo (optional)", "chooseFile": "Choose file", "logoHint": "PNG or JPG",
+    "terms": "I agree to the Terms of Service and Privacy Policy.", "submit": "Create Store Account", "have": "Already have a store account?",
+    "separate": "Your store account is separate from customer accounts.", "newAbout": "A new abaya store on abayaMatch."
+  },
+  "spending": {
+    "tag": "Pending review", "title": "Your store registration is under review",
+    "sub": "Thank you for registering your store with abayaMatch. We are delighted to have you, and our team is now reviewing your application to make sure everything is in place for your customers.",
+    "st1": "Registration submitted", "sd1": "We have received your details",
+    "st2": "Under review", "sd2": "Our team is checking your store",
+    "st3": "Account approved", "sd3": "Log in to your store dashboard",
+    "notify": "You will be notified at {email} as soon as the review is completed. There is nothing else you need to do for now.",
+    "yourEmail": "your email", "home": "Back to homepage", "tip": "Demo tip: an admin can approve this store from"
+  },
+  "slogin": { "title": "Store login", "sub": "Sign in to manage your store and abayas.", "new": "New store?", "demo": "Demo store:" },
+  "dash": {
+    "pill": "Store", "menuLabel": "Store menu", "owner": "Store owner",
+    "menu": { "overview": "Overview", "abayas": "My abayas", "add": "Add new abaya", "orders": "Orders", "profile": "Store profile", "subscription": "Subscription", "account": "Account settings" },
+    "addBtn": "+ Add new abaya", "searchPh": "Search your abayas", "allStatus": "All status", "none": "No abayas found.", "addTitle": "Add a new abaya",
+    "ownerName": "Owner name", "loginEmail": "Login email", "keepPw": "Leave blank to keep your password",
+    "ordersSub": "Orders customers placed for your abayas on abayaMatch.", "noOrders": "No orders yet. Place an order on the customer site to see it here.",
+    "shipFee": "Shipping fee ({cur})", "about": "About your store", "currentPlan": "Current plan",
+    "renews": "Renews automatically. Payments would be handled by Moyasar in the live site.", "changePlan": "Change plan",
+    "welcome": "Welcome back, {name}", "today": "Here is how your store is doing today.",
+    "total": "Total products", "totalSub": "All abayas in your store", "active": "Active products", "activeSub": "Visible to customers",
+    "hidden": "Hidden or drafts", "hiddenSub": "Not shown to customers", "oosSub": "Hidden from search",
+    "ordersStatSub": "Placed on abayaMatch", "sales": "Sales", "salesSub": "From orders in this demo", "latest": "Latest abayas",
+    "backAbayas": "Back to my abayas", "editTitle": "Edit abaya", "publishNote": "Published abayas appear in Explore and photo search right away (demo).",
+    "photo": "Photo", "photoReady": "Photo ready", "noPhoto": "No photo yet", "replace": "Replace photo", "uploadPhoto": "Upload photo",
+    "photoHint": "JPG or PNG. We’ll suggest its color.", "pname": "Abaya name", "pnamePh": "For example: Layal", "brand": "Brand (optional)",
+    "brandPh": "For example: Rawa", "price": "Price ({cur})", "stock": "Stock status", "sizes": "Available sizes", "descPh": "Fabric, cut and details",
+    "draft": "Save as draft", "savePublish": "Save and publish", "publish": "Publish abaya", "defaultDesc": "A new abaya from {store}."
+  },
+  "th": {
+    "abaya": "Abaya", "colors": "Colors", "sizes": "Sizes", "price": "Price", "status": "Status", "action": "Action", "order": "Order", "customer": "Customer",
+    "items": "Items", "total": "Total", "store": "Store", "owner": "Owner", "city": "City", "plan": "Plan", "abayas": "Abayas", "email": "Email",
+    "phone": "Phone", "site": "Store website", "cr": "Commercial registration", "joined": "Joined", "category": "Category", "orders": "Orders",
+    "amount": "Amount", "submitted": "Submitted"
+  },
+  "admin": {
+    "pill": "Admin", "who": "Admin", "menuLabel": "Admin menu",
+    "menu": { "overview": "Overview", "stores": "Stores", "abayas": "Abayas", "customers": "Customers", "subscriptions": "Subscriptions", "reports": "Reports" },
+    "approve": "Approve", "reject": "Reject", "suspend": "Suspend", "reactivate": "Reactivate",
+    "storesSub": "Review new stores and manage store accounts.", "waiting": "Waiting for approval",
+    "ph": { "email": "[store email]", "phone": "[phone number]", "cr": "[CR number]" },
+    "backStores": "Back to stores", "storeInfo": "Store information", "storeAbayas": "Abayas from this store",
+    "abayasSub": "Every abaya listed by stores. Hide any that break the listing rules.",
+    "customersSub": "Customer accounts. Accounts created in this demo appear here.",
+    "subsTitle": "Subscriptions and payments", "activeSubs": "Active subscriptions", "monthly": "Monthly plans", "yearly": "Yearly plans", "storeSubs": "Store subscriptions",
+    "subsNote": "Demo only: no real subscription payments are taken. In the live site, payments would be processed by Moyasar.",
+    "reportsSub": "Live numbers from this demo session.", "searches": "Photo searches", "listed": "Abayas listed", "topColors": "Most searched colors",
+    "noSearches": "No photo searches yet. Try one on the customer site.", "registered": "Registered stores", "pendingTitle": "Stores waiting for approval",
+    "noPending": "No stores are waiting for approval.", "loginTitle": "Admin login", "loginSub": "Log in to manage abayaMatch.",
+    "only": "This login is for abayaMatch administrators only. Customer and store accounts are separate.", "demo": "Demo admin:"
+  },
+  "toast": {
+    "storageFull": "Storage is full. Try a smaller photo.", "demoReset": "Demo reset", "storeSite": "The store’s own website would open here",
+    "orderDetails": "Order {no} details would open here", "unsaved": "Removed from My style", "saved": "Saved to My style",
+    "removedCart": "Removed from cart", "addedCart": "Added to cart", "signedOut": "Signed out", "welcomeBack": "Welcome back, {name}",
+    "accountCreated": "Account created", "changesSaved": "Changes saved", "passwordUpdated": "Password updated",
+    "support": "Support: support@abayamatch.com (demo)", "photoAdded": "Photo added. Suggested color: {c}", "loggedOut": "Logged out",
+    "hidden": "Abaya hidden from the site", "visible": "Abaya visible on the site",
+    "storeActive": "Store approved and active", "storeRejected": "Store rejected", "storeSuspended": "Store suspended",
+    "welcome": "Welcome, {name}", "draftNew": "Saved as a draft. It stays hidden until you publish it.", "published": "Abaya published. It now appears in Explore.",
+    "draftEdit": "Saved as a draft (hidden)", "savedPublished": "Changes saved and published", "accountSaved": "Account settings saved", "profileSaved": "Store profile saved"
+  },
+  "err": {
+    "photoType": "Please choose a JPG or PNG photo", "photoOpen": "That photo could not be opened", "fields": "Please fill in the highlighted fields",
+    "loginDemo": "That email and password don’t match. Try the demo account below.", "min8": "Use at least 8 characters for your password.",
+    "exists": "An account with this email already exists.", "mismatch": "The passwords don’t match.", "mismatchNew": "The new passwords don’t match.",
+    "terms": "Please agree to the Terms of Service and Privacy Policy.", "storeLogin": "That email and password don’t match. Try the demo store below.",
+    "storeState": "This store account is {state}. Please contact abayaMatch.", "login": "That email and password don’t match.",
+    "photoNeeded": "Please upload a photo of the abaya.", "color": "Choose at least one color.", "size": "Choose at least one available size."
+  },
+
+  "colors": { "Black": "Black", "Pink": "Pink", "Burgundy": "Burgundy", "Beige": "Beige", "Blue": "Blue", "Green": "Green", "Purple": "Purple", "Gray": "Gray", "White": "White" },
+  "cats": { "Open abayas": "Open abayas", "Closed abayas": "Closed abayas", "Embroidered": "Embroidered", "Everyday": "Everyday", "Occasion": "Occasion" },
+  "cities": { "Riyadh": "Riyadh", "Jeddah": "Jeddah", "Dammam": "Dammam", "Khobar": "Khobar", "Makkah": "Makkah", "Madinah": "Madinah" },
+  "brands": { "Rawa (رواء)": "Rawa", "Aya (آيا)": "Aya", "HAD (حاد)": "HAD" },
+  "people": { "Amal Al-Ghamdi": "Amal Al-Ghamdi", "Lama Al-Zahrani": "Lama Al-Zahrani", "Hessa Al-Mutairi": "Hessa Al-Mutairi", "Dana Al-Subaie": "Dana Al-Subaie" },
+  "stores": {
+    "ward": { "name": "Ward Boutique", "owner": "Mona Al-Shehri", "about": "Elegant everyday and occasion abayas, tailored in Riyadh." },
+    "sadeem": { "name": "Sadeem", "owner": "Nouf Al-Dossari", "about": "Soft fabrics and classic cuts with a modern finish." },
+    "tala": { "name": "Tala Abayas", "owner": "Rahaf Al-Harthi", "about": "Hand-embroidered abayas made in small batches." },
+    "ruba": { "name": "Ruba Collection", "owner": "Ruba Al-Fahad", "about": "Minimal closed abayas for work and everyday wear." },
+    "lamsa": { "name": "Lamsa Abayas", "owner": "Sara Al-Qahtani", "about": "Waiting for approval." },
+    "noor": { "name": "Noor Boutique", "owner": "Huda Al-Harbi", "about": "Waiting for approval." },
+    "sitr": { "name": "Dar Al Sitr", "owner": "Reem Al-Otaibi", "about": "Waiting for approval." }
+  },
+  "products": {
+    "jory": { "name": "Jory", "description": "A soft denim-blue abaya for easy daytime wear." },
+    "asma": { "name": "Asma", "description": "A light sky-blue open abaya in airy linen." },
+    "rawa-chain": { "name": "Rawa Chain Abaya", "description": "A black abaya with burgundy suede-look panels and chain embroidery along the front and cuffs." },
+    "rawa-plum": { "name": "Rawa Plum Velvet", "description": "A deep plum crushed-velvet abaya with a soft, relaxed drape." },
+    "rawa-wine": { "name": "Rawa Wine Velvet", "description": "A wine-red crushed-velvet abaya with a dark shimmer panel across the shoulders." },
+    "aya-jewel": { "name": "Aya Jewel Velvet", "description": "An open velvet abaya in deep green with jewel-tone teal, purple and amber, finished with flared sleeves and a dark velvet hem." },
+    "aya-olive": { "name": "Aya Olive Velvet", "description": "A draped olive-green velvet abaya with woven checked panels down the front and on the cuffs." },
+    "aya-emerald": { "name": "Aya Emerald Print", "description": "An open emerald abaya with a soft suede-look panel and geometric printed silk sides in teal, olive and cream." },
+    "pink-pastel": { "name": "Pastel Pink Abaya", "description": "A flowing open abaya in soft pastel pink with watercolor tones of lilac and blue, worn over a white inner dress." },
+    "pink-lace": { "name": "Blush Lace Cuff Abaya", "description": "A blush-pink open abaya in a smooth crepe with delicate lace trim at the cuffs." },
+    "had-charcoal": { "name": "HAD Charcoal Abaya", "description": "A relaxed open abaya in charcoal gray with wide kimono sleeves, a light chiffon front panel and a woven label on the sleeve." },
+    "had-velvet": { "name": "HAD Silver Velvet Abaya", "description": "An open velvet abaya in black and silver-gray, with beaded trim down the front and thumb-hole cuffs." },
+    "white-landscape": { "name": "Ivory Landscape Abaya", "description": "A flowing ivory-white abaya with wide sleeves and soft landscape-print bands in pastel pink, mint and gold at the cuffs and hem." },
+    "rawa-linen": { "name": "Rawa Beige Linen", "description": "A relaxed open abaya in textured beige linen with a soft collar, button placket and full flared skirt." },
+    "had-cream": { "name": "HAD Cream Stitch Abaya", "description": "A light cream-beige open abaya in a soft woven fabric with olive diamond motifs and a stitched border at the hem and cuffs." },
+    "black-lace-trim": { "name": "Black Lace Trim Abaya", "description": "A flowing black abaya with wide sleeves and delicate cream lace trim at the shoulders and cuffs." },
+    "black-textured": { "name": "Black Textured Abaya", "description": "A full black abaya in a softly textured crinkle fabric with a smooth front panel." },
+    "black-velvet": { "name": "Black Velvet Abaya", "description": "A relaxed black velvet abaya with wide batwing sleeves and soft pleated satin cuffs." }
+  }
+}
